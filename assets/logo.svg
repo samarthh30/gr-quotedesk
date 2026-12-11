@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48">
+  <rect x="0" y="4" width="40" height="40" rx="3" fill="#E8731C"/>
+  <path d="M8 14 h24 v6 h-17 v8 h17 v6 h-24 z" fill="#16263A"/>
+  <path d="M30 24 l6 0 0 10 -6 0 z" fill="#16263A"/>
+  <text x="52" y="24" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" letter-spacing="1.5">GR QUOTEDESK</text>
+  <text x="52" y="40" font-family="IBM Plex Sans, Arial, sans-serif" font-size="9.5" fill="#AFC0D3" letter-spacing="1">GR ENTERPRISES · SINCE 1985</text>
+</svg>
